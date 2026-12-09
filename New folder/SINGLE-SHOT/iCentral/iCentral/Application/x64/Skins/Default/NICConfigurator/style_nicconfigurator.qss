@@ -1,0 +1,145 @@
+/* 网卡配置工具 */
+
+*{
+	font-family: "Arial";
+	font-size: 12px;
+}
+
+NicConfigure {	
+	min-height: 417px;
+	max-height: 417px;
+	background-color: #292a2b;	
+	border: 1px solid #171717;
+}
+
+NicConfigure QLabel{
+	color: #9d9d9d;
+}
+
+NicConfigure CCommonTitleBar {
+	min-height: 36px;
+	max-height: 36px;
+}
+NicConfigure CCommonTitleBar QWidget#widGlobol {
+	background-color: #2f2f30;
+	border-radius: 2px 2px 0px 0px;
+}
+NicConfigure CCommonTitleBar QLabel#lbTitle {	
+	font-size: 16px;
+	color: #ffffff;
+	background-color: #2f2f30;
+}
+NicConfigure QToolButton#btnClose {
+	min-width: 24px;
+	min-height: 24px;
+	max-width: 24px;
+	max-height: 24px;
+	border-image: url("Skins/Default/CamClient/Btn_Common_WinClose_Normal.png");
+	background-color: #2f2f30;
+}
+NicConfigure QToolButton#btnClose:hover {
+	border-image: url("Skins/Default/CamClient/Btn_Common_WinClose_Hover.png");
+}
+NicConfigure QToolButton#btnClose:pressed {
+	border-image: url("Skins/Default/CamClient/Btn_Common_WinClose_Pressed.png");
+}
+
+
+NicConfigure QFrame#line1 {
+	background-color: #121213;
+}
+NicConfigure QFrame#line2{
+	border: 2px dotted rgba(0, 0, 0, 30%);
+}
+NicConfigure QFrame#line3 {
+	background-color: rgb(55, 55, 55);
+}
+
+NicConfigure QComboBox#comboBox_Jumbo{
+	min-width: 103px;
+	max-width: 103px;
+	padding-left: 10px;
+}
+NicConfigure QSpinBox#spinBox_ReceiveBuffers, QSpinBox#spinBox_TransmitBuffers{
+	min-width: 108px;
+	max-width: 108px;
+	padding-left: 10px;
+}
+NicConfigure QPushButton#btnDevMgr, QPushButton#btnIPProp{
+	min-width: 119px;
+	max-width: 119px;
+}
+
+NicConfigure QPushButton[highlight="1"] {
+	min-width: 80px;
+	min-height: 32px;
+	max-width: 80px;
+	max-height: 32px;
+	font-size: 12px;
+	border-radius: 1px;
+}
+NicConfigure QPushButton[highlight="1"] {		
+	color: #e2e2e2;
+	background-color: #4c4d4e;
+}
+NicConfigure QPushButton[highlight="1"]:hover {
+	color: #ffffff ;
+	background-color: #545557;
+} 
+NicConfigure QPushButton[highlight="1"]:pressed {
+	color: #ffffff;
+	background-color: #48494a ;
+} 
+NicConfigure QPushButton[highlight="1"]:disabled {
+	color: #7a7d7f;
+	background-color: #48494a;
+} 
+NicConfigure QPushButton[highlight="0"] {
+	min-width: 80px;
+	min-height: 30px;
+	max-width: 80px;
+	max-height: 30px;
+	font-size: 12px;
+	border-radius: 1px;
+}
+NicConfigure QPushButton[highlight="0"] {		
+	color: #979797;
+	background-color: #292a2b;
+	border: 1px solid #555555;
+}
+NicConfigure QPushButton[highlight="0"]:hover {
+	color: #ffffff ;
+	background-color: #545557;
+	border: 1px solid #555555;
+} 
+NicConfigure QPushButton[highlight="0"]:pressed {
+	color: #ffffff;
+	background-color: #48494a ;  
+	border: 1px solid #555555;
+} 
+NicConfigure QPushButton[highlight="0"]:disabled {
+	color: #515253;
+	background-color: #292a2b;
+	border: 1px solid #48494a;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

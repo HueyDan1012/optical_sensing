@@ -1,0 +1,257 @@
+************************************* Invoked: T5 Thg4 20 15:25:05 2023
+[0] Arguments: D:\SINGLE-SHOT\NKT Photonics CONTROL\CONTROL_Setup_1.3.4.761.exe
+[8] Operations sanity check succeeded.
+[11] Language: en-US
+[1393] Loaded control script ":/metadata/installer-config/controlscript_qs.qs"
+[1393] Using control script: ":/metadata/installer-config/controlscript_qs.qs"
+[2937] Preparing meta information download...
+[2971] Warning: Empty filename passed to function
+[2971] Warning: Empty filename passed to function
+[2971] Warning: Empty filename passed to function
+[3159] Warning: Empty filename passed to function
+[3160] Warning: Empty filename passed to function
+[3160] Warning: Empty filename passed to function
+[3160] Warning: Empty filename passed to function
+[3160] Warning: Empty filename passed to function
+[3161] Warning: Empty filename passed to function
+[63578] Installation space required: "66.82 MB" Temporary space required: "0.00 bytes" Local repository size: "0.00 bytes"
+[63580] Tmp is on a different volume than the installation directory. Tmp volume mount point: "C:\\" Free space available: "34.98 GB" Install volume mount point: "D:\\" Free space available: "111.74 GB"
+[64422] backup  operation: Mkdir
+[64422] 	- arguments: D:/SINGLE-SHOT/NKT
+[64422] Done
+[64422] perform  operation: Mkdir
+[64422] 	- arguments: D:/SINGLE-SHOT/NKT
+[64422] Done
+[64423] Preparing the installation...
+[64423] Install size: 20 components
+[64431] Installing version 10.1.8 of the Silabs driver (Win10)
+[64440] Installing component CONTROL Application
+[64440] backup com.nktphotonics.control operation: Extract
+[64440] 	- arguments: installer://com.nktphotonics.control/1.3.4.761content.7z, D:/SINGLE-SHOT/NKT
+[64440] Done
+[64440] perform com.nktphotonics.control operation: Extract
+[64440] 	- arguments: installer://com.nktphotonics.control/1.3.4.761content.7z, D:/SINGLE-SHOT/NKT
+[65324] Done
+[65325] backup com.nktphotonics.control operation: Extract
+[65325] 	- arguments: installer://com.nktphotonics.control/1.3.4.761iconengines.7z, D:/SINGLE-SHOT/NKT
+[65325] Done
+[65325] perform com.nktphotonics.control operation: Extract
+[65325] 	- arguments: installer://com.nktphotonics.control/1.3.4.761iconengines.7z, D:/SINGLE-SHOT/NKT
+[65331] Done
+[65331] backup com.nktphotonics.control operation: Extract
+[65331] 	- arguments: installer://com.nktphotonics.control/1.3.4.761imageformats.7z, D:/SINGLE-SHOT/NKT
+[65331] Done
+[65331] perform com.nktphotonics.control operation: Extract
+[65331] 	- arguments: installer://com.nktphotonics.control/1.3.4.761imageformats.7z, D:/SINGLE-SHOT/NKT
+[65376] Done
+[65376] backup com.nktphotonics.control operation: Extract
+[65376] 	- arguments: installer://com.nktphotonics.control/1.3.4.761manual.7z, D:/SINGLE-SHOT/NKT
+[65376] Done
+[65376] perform com.nktphotonics.control operation: Extract
+[65376] 	- arguments: installer://com.nktphotonics.control/1.3.4.761manual.7z, D:/SINGLE-SHOT/NKT
+[65536] Done
+[65536] backup com.nktphotonics.control operation: Extract
+[65536] 	- arguments: installer://com.nktphotonics.control/1.3.4.761platforms.7z, D:/SINGLE-SHOT/NKT
+[65536] Done
+[65536] perform com.nktphotonics.control operation: Extract
+[65536] 	- arguments: installer://com.nktphotonics.control/1.3.4.761platforms.7z, D:/SINGLE-SHOT/NKT
+[65591] Done
+[65591] backup com.nktphotonics.control operation: Extract
+[65591] 	- arguments: installer://com.nktphotonics.control/1.3.4.761plugins.7z, D:/SINGLE-SHOT/NKT
+[65591] Done
+[65592] perform com.nktphotonics.control operation: Extract
+[65592] 	- arguments: installer://com.nktphotonics.control/1.3.4.761plugins.7z, D:/SINGLE-SHOT/NKT
+[65594] Done
+[65594] backup com.nktphotonics.control operation: Extract
+[65595] 	- arguments: installer://com.nktphotonics.control/1.3.4.761printsupport.7z, D:/SINGLE-SHOT/NKT
+[65595] Done
+[65595] perform com.nktphotonics.control operation: Extract
+[65595] 	- arguments: installer://com.nktphotonics.control/1.3.4.761printsupport.7z, D:/SINGLE-SHOT/NKT
+[65600] Done
+[65601] backup com.nktphotonics.control operation: Extract
+[65601] 	- arguments: installer://com.nktphotonics.control/1.3.4.761Silabs.7z, D:/SINGLE-SHOT/NKT
+[65601] Done
+[65601] perform com.nktphotonics.control operation: Extract
+[65601] 	- arguments: installer://com.nktphotonics.control/1.3.4.761Silabs.7z, D:/SINGLE-SHOT/NKT
+[65695] Done
+[65695] backup com.nktphotonics.control operation: Extract
+[65695] 	- arguments: installer://com.nktphotonics.control/1.3.4.761sqldrivers.7z, D:/SINGLE-SHOT/NKT
+[65695] Done
+[65695] perform com.nktphotonics.control operation: Extract
+[65695] 	- arguments: installer://com.nktphotonics.control/1.3.4.761sqldrivers.7z, D:/SINGLE-SHOT/NKT
+[65731] Done
+[65731] backup com.nktphotonics.control operation: CreateShortcut
+[65731] 	- arguments: D:/SINGLE-SHOT/NKT/CONTROL.exe, C:\Users\FX505DT\OneDrive\Ta`i liê?u\Máy tính/CONTROL.lnk, workingDirectory=D:/SINGLE-SHOT/NKT
+[65731] Done
+[65731] perform com.nktphotonics.control operation: CreateShortcut
+[65731] 	- arguments: D:/SINGLE-SHOT/NKT/CONTROL.exe, C:\Users\FX505DT\OneDrive\Ta`i liê?u\Máy tính/CONTROL.lnk
+[65786] Done
+[65786] backup com.nktphotonics.control operation: CreateShortcut
+[65786] 	- arguments: D:/SINGLE-SHOT/NKT/CONTROL.exe, C:\Users\FX505DT\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\NKT Photonics/CONTROL/CONTROL.lnk, workingDirectory=D:/SINGLE-SHOT/NKT
+[65786] Done
+[65786] perform com.nktphotonics.control operation: CreateShortcut
+[65786] 	- arguments: D:/SINGLE-SHOT/NKT/CONTROL.exe, C:\Users\FX505DT\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\NKT Photonics/CONTROL/CONTROL.lnk
+[65797] Done
+[65797] backup com.nktphotonics.control operation: CreateShortcut
+[65797] 	- arguments: D:/SINGLE-SHOT/NKT/maintenancetool.exe, C:\Users\FX505DT\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\NKT Photonics/CONTROL/Uninstall.lnk, workingDirectory=D:/SINGLE-SHOT/NKT
+[65797] Done
+[65797] perform com.nktphotonics.control operation: CreateShortcut
+[65797] 	- arguments: D:/SINGLE-SHOT/NKT/maintenancetool.exe, C:\Users\FX505DT\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\NKT Photonics/CONTROL/Uninstall.lnk
+[65806] Done
+[65806] Starting elevated process "D:\\SINGLE-SHOT\\NKT Photonics CONTROL\\CONTROL_Setup_1.3.4.761.exe" with arguments " --start-server PRODUCTION,{b2be0db9-1699-4e35-8c7a-d6eb0a7aea33},{b0cfc248-ac40-4c54-97de-92fc57bd0192}"
+[68826] Finished starting elevated process.
+[68991] "Execute" as admin: true
+[68991] backup com.nktphotonics.control operation: Execute
+[68992] 	- arguments: {1,256,1073741825}, D:/SINGLE-SHOT/NKT\Silabs\1018\CP210xVCPInstaller_x64.exe, /P, workingdirectory=D:/SINGLE-SHOT/NKT\Silabs\1018
+[68992] Done
+[69012] perform com.nktphotonics.control operation: Execute
+[69013] 	- arguments: {1,256,1073741825}, D:/SINGLE-SHOT/NKT\Silabs\1018\CP210xVCPInstaller_x64.exe, /P, workingdirectory=D:/SINGLE-SHOT/NKT\Silabs\1018
+[69019] ElevatedExecuteOperation setWorkingDirectory: "D:/SINGLE-SHOT/NKT\\Silabs\\1018"
+[69019] D:/SINGLE-SHOT/NKT\\Silabs\\1018\\CP210xVCPInstaller_x64.exe" started, arguments: "/P
+[75747] Done
+[75748] backup com.nktphotonics.control operation: License
+[75748] 	- arguments:
+[75748] Done
+[75748] perform com.nktphotonics.control operation: License
+[75748] 	- arguments:
+[75749] Done
+[75750] Installing component PubAcoustikLib Library
+[75750] backup com.nktphotonics.control.acoustiklib operation: Extract
+[75750] 	- arguments: installer://com.nktphotonics.control.acoustiklib/1.3.5.761plugins.7z, D:/SINGLE-SHOT/NKT
+[75750] Done
+[75751] perform com.nktphotonics.control.acoustiklib operation: Extract
+[75751] 	- arguments: installer://com.nktphotonics.control.acoustiklib/1.3.5.761plugins.7z, D:/SINGLE-SHOT/NKT
+[75769] Done
+[75770] Installing component PubAeroPulseFS20AlphaLib Library
+[75770] backup com.nktphotonics.control.aeropulsefs20alphalib operation: Extract
+[75770] 	- arguments: installer://com.nktphotonics.control.aeropulsefs20alphalib/1.3.10.761plugins.7z, D:/SINGLE-SHOT/NKT
+[75770] Done
+[75771] perform com.nktphotonics.control.aeropulsefs20alphalib operation: Extract
+[75771] 	- arguments: installer://com.nktphotonics.control.aeropulsefs20alphalib/1.3.10.761plugins.7z, D:/SINGLE-SHOT/NKT
+[75785] Done
+[75788] Installing component PubAeroPulseFS50Lib Library
+[75788] backup com.nktphotonics.control.aeropulsefs50lib operation: Extract
+[75788] 	- arguments: installer://com.nktphotonics.control.aeropulsefs50lib/1.3.4.761plugins.7z, D:/SINGLE-SHOT/NKT
+[75788] Done
+[75788] perform com.nktphotonics.control.aeropulsefs50lib operation: Extract
+[75788] 	- arguments: installer://com.nktphotonics.control.aeropulsefs50lib/1.3.4.761plugins.7z, D:/SINGLE-SHOT/NKT
+[75803] Done
+[75804] Installing component PubAeroPulseLib Library
+[75805] backup com.nktphotonics.control.aeropulselib operation: Extract
+[75805] 	- arguments: installer://com.nktphotonics.control.aeropulselib/1.3.4.761plugins.7z, D:/SINGLE-SHOT/NKT
+[75805] Done
+[75805] perform com.nktphotonics.control.aeropulselib operation: Extract
+[75805] 	- arguments: installer://com.nktphotonics.control.aeropulselib/1.3.4.761plugins.7z, D:/SINGLE-SHOT/NKT
+[75822] Done
+[75824] Installing component PubAtlantisLib Library
+[75824] backup com.nktphotonics.control.atlantislib operation: Extract
+[75824] 	- arguments: installer://com.nktphotonics.control.atlantislib/1.3.2.761plugins.7z, D:/SINGLE-SHOT/NKT
+[75824] Done
+[75824] perform com.nktphotonics.control.atlantislib operation: Extract
+[75824] 	- arguments: installer://com.nktphotonics.control.atlantislib/1.3.2.761plugins.7z, D:/SINGLE-SHOT/NKT
+[75838] Done
+[75839] Installing component PubBasikLib Library
+[75839] backup com.nktphotonics.control.basiklib operation: Extract
+[75839] 	- arguments: installer://com.nktphotonics.control.basiklib/1.3.1.761plugins.7z, D:/SINGLE-SHOT/NKT
+[75839] Done
+[75839] perform com.nktphotonics.control.basiklib operation: Extract
+[75839] 	- arguments: installer://com.nktphotonics.control.basiklib/1.3.1.761plugins.7z, D:/SINGLE-SHOT/NKT
+[75856] Done
+[75858] Installing component PubBoostikLCLib Library
+[75859] backup com.nktphotonics.control.boostiklclib operation: Extract
+[75859] 	- arguments: installer://com.nktphotonics.control.boostiklclib/1.0.10.761plugins.7z, D:/SINGLE-SHOT/NKT
+[75859] Done
+[75859] perform com.nktphotonics.control.boostiklclib operation: Extract
+[75859] 	- arguments: installer://com.nktphotonics.control.boostiklclib/1.0.10.761plugins.7z, D:/SINGLE-SHOT/NKT
+[75870] Done
+[75872] Installing component PubCompactLib Library
+[75872] backup com.nktphotonics.control.compactlib operation: Extract
+[75872] 	- arguments: installer://com.nktphotonics.control.compactlib/1.3.2.761plugins.7z, D:/SINGLE-SHOT/NKT
+[75872] Done
+[75872] perform com.nktphotonics.control.compactlib operation: Extract
+[75872] 	- arguments: installer://com.nktphotonics.control.compactlib/1.3.2.761plugins.7z, D:/SINGLE-SHOT/NKT
+[75885] Done
+[75886] Installing component PubEVOLib Library
+[75886] backup com.nktphotonics.control.evolib operation: Extract
+[75886] 	- arguments: installer://com.nktphotonics.control.evolib/1.3.5.761plugins.7z, D:/SINGLE-SHOT/NKT
+[75886] Done
+[75887] perform com.nktphotonics.control.evolib operation: Extract
+[75887] 	- arguments: installer://com.nktphotonics.control.evolib/1.3.5.761plugins.7z, D:/SINGLE-SHOT/NKT
+[75901] Done
+[75902] Installing component PubEVOalfaLib Library
+[75902] backup com.nktphotonics.control.evoalfalib operation: Extract
+[75902] 	- arguments: installer://com.nktphotonics.control.evoalfalib/1.3.2.761plugins.7z, D:/SINGLE-SHOT/NKT
+[75902] Done
+[75902] perform com.nktphotonics.control.evoalfalib operation: Extract
+[75902] 	- arguments: installer://com.nktphotonics.control.evoalfalib/1.3.2.761plugins.7z, D:/SINGLE-SHOT/NKT
+[75916] Done
+[75918] Installing component PubExtendUVLib Library
+[75918] backup com.nktphotonics.control.extenduvlib operation: Extract
+[75918] 	- arguments: installer://com.nktphotonics.control.extenduvlib/1.3.1.761plugins.7z, D:/SINGLE-SHOT/NKT
+[75918] Done
+[75918] perform com.nktphotonics.control.extenduvlib operation: Extract
+[75918] 	- arguments: installer://com.nktphotonics.control.extenduvlib/1.3.1.761plugins.7z, D:/SINGLE-SHOT/NKT
+[75928] Done
+[75930] Installing component PubExtremeLib Library
+[75930] backup com.nktphotonics.control.extremelib operation: Extract
+[75930] 	- arguments: installer://com.nktphotonics.control.extremelib/1.3.2.761plugins.7z, D:/SINGLE-SHOT/NKT
+[75930] Done
+[75930] perform com.nktphotonics.control.extremelib operation: Extract
+[75930] 	- arguments: installer://com.nktphotonics.control.extremelib/1.3.2.761plugins.7z, D:/SINGLE-SHOT/NKT
+[75942] Done
+[75944] Installing component PubFianiumLib Library
+[75944] backup com.nktphotonics.control.fianiumlib operation: Extract
+[75944] 	- arguments: installer://com.nktphotonics.control.fianiumlib/1.3.6.761plugins.7z, D:/SINGLE-SHOT/NKT
+[75944] Done
+[75945] perform com.nktphotonics.control.fianiumlib operation: Extract
+[75945] 	- arguments: installer://com.nktphotonics.control.fianiumlib/1.3.6.761plugins.7z, D:/SINGLE-SHOT/NKT
+[75958] Done
+[75960] Installing component PubHarmonicLib Library
+[75960] backup com.nktphotonics.control.harmoniclib operation: Extract
+[75960] 	- arguments: installer://com.nktphotonics.control.harmoniclib/1.0.11.761plugins.7z, D:/SINGLE-SHOT/NKT
+[75960] Done
+[75960] perform com.nktphotonics.control.harmoniclib operation: Extract
+[75960] 	- arguments: installer://com.nktphotonics.control.harmoniclib/1.0.11.761plugins.7z, D:/SINGLE-SHOT/NKT
+[75976] Done
+[75978] Installing component PubMiRLib Library
+[75978] backup com.nktphotonics.control.mirlib operation: Extract
+[75978] 	- arguments: installer://com.nktphotonics.control.mirlib/1.3.2.761plugins.7z, D:/SINGLE-SHOT/NKT
+[75978] Done
+[75978] perform com.nktphotonics.control.mirlib operation: Extract
+[75978] 	- arguments: installer://com.nktphotonics.control.mirlib/1.3.2.761plugins.7z, D:/SINGLE-SHOT/NKT
+[75991] Done
+[75993] Installing component PubOrigamiLib Library
+[75993] backup com.nktphotonics.control.origamilib operation: Extract
+[75993] 	- arguments: installer://com.nktphotonics.control.origamilib/1.0.10.761plugins.7z, D:/SINGLE-SHOT/NKT
+[75993] Done
+[75993] perform com.nktphotonics.control.origamilib operation: Extract
+[75993] 	- arguments: installer://com.nktphotonics.control.origamilib/1.0.10.761plugins.7z, D:/SINGLE-SHOT/NKT
+[76007] Done
+[76009] Installing component PubSelectLib Library
+[76009] backup com.nktphotonics.control.selectlib operation: Extract
+[76009] 	- arguments: installer://com.nktphotonics.control.selectlib/1.3.3.761plugins.7z, D:/SINGLE-SHOT/NKT
+[76009] Done
+[76009] perform com.nktphotonics.control.selectlib operation: Extract
+[76009] 	- arguments: installer://com.nktphotonics.control.selectlib/1.3.3.761plugins.7z, D:/SINGLE-SHOT/NKT
+[76023] Done
+[76025] Installing component PubToolsLib Library
+[76025] backup com.nktphotonics.control.toolslib operation: Extract
+[76025] 	- arguments: installer://com.nktphotonics.control.toolslib/1.3.1.761plugins.7z, D:/SINGLE-SHOT/NKT
+[76025] Done
+[76025] perform com.nktphotonics.control.toolslib operation: Extract
+[76025] 	- arguments: installer://com.nktphotonics.control.toolslib/1.3.1.761plugins.7z, D:/SINGLE-SHOT/NKT
+[76037] Done
+[76039] Installing component PubVariaLib Library
+[76039] backup com.nktphotonics.control.varialib operation: Extract
+[76040] 	- arguments: installer://com.nktphotonics.control.varialib/1.3.1.761plugins.7z, D:/SINGLE-SHOT/NKT
+[76040] Done
+[76040] perform com.nktphotonics.control.varialib operation: Extract
+[76040] 	- arguments: installer://com.nktphotonics.control.varialib/1.3.1.761plugins.7z, D:/SINGLE-SHOT/NKT
+[76050] Done
+[76056] Writing maintenance tool: "D:/SINGLE-SHOT/NKT/maintenancetool.exe.new"
+[76056] Writing maintenance tool.
+[76120] Wrote permissions for maintenance tool.
+[76201] Maintenance tool restart: false.
+[76203] Installation finished!
+[76208] Warning: QString::arg: Argument missing: Run the newly installed CONTROL application, CONTROL
+[79235] starting "D:/SINGLE-SHOT/NKT/CONTROL.exe" ()

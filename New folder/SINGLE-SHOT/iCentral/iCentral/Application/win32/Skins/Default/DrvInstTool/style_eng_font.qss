@@ -1,0 +1,8 @@
+*{
+	font-family: "Arial";
+}
+
+DrvInstTool QLabel#label_GigEStateDesc, QLabel#label_UsbStateDesc, QLabel#label_DsStateDesc,
+DrvInstTool QLabel#label_GigEDesc, QLabel#label_UsbDesc, QLabel#label_DsDesc {
+	font-size: 14px;
+}
